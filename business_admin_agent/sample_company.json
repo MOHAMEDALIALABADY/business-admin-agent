@@ -1,0 +1,84 @@
+{
+  "_note": "Invented sample data for a made-up company. Not real figures, not a real company.",
+  "as_of": "2026-11-30",
+  "currency": "USD",
+  "sales": [
+    {"date": "2026-11-17", "region": "North", "product": "Widget A", "amount": 3900, "units": 78},
+    {"date": "2026-11-19", "region": "South", "product": "Widget B", "amount": 2750, "units": 55},
+    {"date": "2026-11-21", "region": "East", "product": "Service plan", "amount": 5200, "units": 26},
+    {"date": "2026-11-24", "region": "North", "product": "Widget A", "amount": 4600, "units": 92},
+    {"date": "2026-11-24", "region": "West", "product": "Widget C", "amount": 1800, "units": 30},
+    {"date": "2026-11-25", "region": "South", "product": "Widget B", "amount": 3350, "units": 67},
+    {"date": "2026-11-25", "region": "East", "product": "Service plan", "amount": 6100, "units": 31},
+    {"date": "2026-11-26", "region": "North", "product": "Widget C", "amount": 2400, "units": 40},
+    {"date": "2026-11-27", "region": "West", "product": "Widget A", "amount": 3800, "units": 76},
+    {"date": "2026-11-27", "region": "East", "product": "Widget B", "amount": 2900, "units": 58},
+    {"date": "2026-11-28", "region": "South", "product": "Service plan", "amount": 4700, "units": 24},
+    {"date": "2026-11-29", "region": "North", "product": "Widget B", "amount": 3050, "units": 61},
+    {"date": "2026-11-30", "region": "West", "product": "Widget C", "amount": 2150, "units": 36}
+  ],
+  "expenses": [
+    {"id": "EXP-1039", "date": "2026-11-20", "category": "Marketing", "department": "Marketing", "amount": 3100, "status": "approved"},
+    {"id": "EXP-1040", "date": "2026-11-26", "category": "Travel", "department": "Sales", "amount": 820, "status": "pending"},
+    {"id": "EXP-1041", "date": "2026-11-27", "category": "Software", "department": "IT", "amount": 1450, "status": "pending"},
+    {"id": "EXP-1042", "date": "2026-11-28", "category": "Supplies", "department": "Operations", "amount": 260, "status": "pending"}
+  ],
+  "budget": [
+    {"department": "Sales", "category": "Travel", "budget": 5000, "actual": 5820},
+    {"department": "Sales", "category": "Salaries", "budget": 22000, "actual": 21850},
+    {"department": "Marketing", "category": "Advertising", "budget": 9000, "actual": 10400},
+    {"department": "Marketing", "category": "Events", "budget": 3000, "actual": 2100},
+    {"department": "Operations", "category": "Supplies", "budget": 4000, "actual": 3720},
+    {"department": "Operations", "category": "Maintenance", "budget": 2500, "actual": 2890},
+    {"department": "IT", "category": "Software", "budget": 6000, "actual": 7450},
+    {"department": "Finance", "category": "Professional fees", "budget": 3500, "actual": 3380}
+  ],
+  "invoices": [
+    {"id": "INV-2026", "customer": "Customer F", "issued": "2026-06-01", "due": "2026-07-01", "amount": 1900, "paid": 500},
+    {"id": "INV-2033", "customer": "Customer E", "issued": "2026-08-10", "due": "2026-09-09", "amount": 2750, "paid": 0},
+    {"id": "INV-2038", "customer": "Customer A", "issued": "2026-09-15", "due": "2026-10-15", "amount": 8400, "paid": 8400},
+    {"id": "INV-2041", "customer": "Customer B", "issued": "2026-09-30", "due": "2026-10-30", "amount": 4200, "paid": 0},
+    {"id": "INV-2047", "customer": "Customer C", "issued": "2026-10-20", "due": "2026-11-19", "amount": 6150, "paid": 1000},
+    {"id": "INV-2049", "customer": "Customer G", "issued": "2026-10-10", "due": "2026-11-09", "amount": 980, "paid": 0},
+    {"id": "INV-2052", "customer": "Customer D", "issued": "2026-11-05", "due": "2026-12-05", "amount": 3300, "paid": 0},
+    {"id": "INV-2056", "customer": "Customer A", "issued": "2026-11-20", "due": "2026-12-20", "amount": 5600, "paid": 0}
+  ],
+  "tasks": [
+    {"id": "T-101", "project": "ERP rollout", "title": "Map chart of accounts", "owner": "Huda", "status": "done", "due": "2026-11-10"},
+    {"id": "T-102", "project": "ERP rollout", "title": "Migrate customer list", "owner": "Omar", "status": "blocked", "due": "2026-11-20"},
+    {"id": "T-103", "project": "ERP rollout", "title": "User training", "owner": "Sara", "status": "todo", "due": "2026-12-15"},
+    {"id": "T-104", "project": "ERP rollout", "title": "Go-live checklist", "owner": "Huda", "status": "doing", "due": "2026-12-10"},
+    {"id": "T-201", "project": "Store opening", "title": "Lease signed", "owner": "Karim", "status": "done", "due": "2026-10-30"},
+    {"id": "T-202", "project": "Store opening", "title": "Stock delivery", "owner": "Tarek", "status": "doing", "due": "2026-11-25"},
+    {"id": "T-203", "project": "Store opening", "title": "Staff hiring", "owner": "Mona", "status": "todo", "due": "2026-12-08"},
+    {"id": "T-301", "project": "Year-end close", "title": "Bank reconciliation", "owner": "Hana", "status": "doing", "due": "2026-12-04"},
+    {"id": "T-302", "project": "Year-end close", "title": "Accruals review", "owner": "Hana", "status": "todo", "due": "2026-11-28"},
+    {"id": "T-303", "project": "Year-end close", "title": "Fixed asset register", "owner": "Youssef", "status": "done", "due": "2026-11-15"}
+  ],
+  "staff": [
+    {"name": "Omar", "department": "Sales", "status": "active"},
+    {"name": "Sara", "department": "Sales", "status": "active"},
+    {"name": "Mona", "department": "Marketing", "status": "active"},
+    {"name": "Layla", "department": "Marketing", "status": "active"},
+    {"name": "Karim", "department": "Operations", "status": "active"},
+    {"name": "Tarek", "department": "Operations", "status": "active"},
+    {"name": "Huda", "department": "IT", "status": "active"},
+    {"name": "Hana", "department": "Finance", "status": "active"},
+    {"name": "Youssef", "department": "Finance", "status": "active"},
+    {"name": "Nadia", "department": "Finance", "status": "left"}
+  ],
+  "leave": [
+    {"name": "Omar", "type": "sick", "from": "2026-11-28", "to": "2026-11-28", "days": 1, "status": "approved"},
+    {"name": "Sara", "type": "annual", "from": "2026-12-07", "to": "2026-12-09", "days": 3, "status": "approved"},
+    {"name": "Layla", "type": "annual", "from": "2026-12-14", "to": "2026-12-18", "days": 5, "status": "pending"},
+    {"name": "Youssef", "type": "annual", "from": "2026-12-21", "to": "2026-12-22", "days": 2, "status": "approved"},
+    {"name": "Tarek", "type": "unpaid", "from": "2027-01-05", "to": "2027-01-09", "days": 5, "status": "pending"}
+  ],
+  "inventory": [
+    {"sku": "SKU-100", "item": "Widget A", "on_hand": 42, "reorder_point": 60, "reorder_qty": 200, "lead_time_days": 14, "unit_cost": 3.5},
+    {"sku": "SKU-200", "item": "Widget B", "on_hand": 130, "reorder_point": 80, "reorder_qty": 150, "lead_time_days": 10, "unit_cost": 4.2},
+    {"sku": "SKU-300", "item": "Widget C", "on_hand": 0, "reorder_point": 40, "reorder_qty": 120, "lead_time_days": 21, "unit_cost": 6.0},
+    {"sku": "SKU-400", "item": "Packaging box", "on_hand": 55, "reorder_point": 50, "reorder_qty": 500, "lead_time_days": 7, "unit_cost": 0.4},
+    {"sku": "SKU-500", "item": "Label roll", "on_hand": 18, "reorder_point": 25, "reorder_qty": 100, "lead_time_days": 5, "unit_cost": 1.1}
+  ]
+}
